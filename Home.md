@@ -1,8 +1,6 @@
 Welcome to the payment_system wiki!
 
 
-***
-[https://fanshuangstrive.github.io](https://fanshuangstrive.github.io)
 
 # 金融科技
 
@@ -14,4 +12,9 @@ Welcome to the payment_system wiki!
 * 投资管理包含机器人投资顾问、电子自动交易、智慧合同等；
 * 市场设施包括电子聚合器、大数据、云计算、电子身份认证等。
 
-    
+
+***
+
+`
+[https://fanshuangstrive.github.io](https://fanshuangstrive.github.io)    
+`
